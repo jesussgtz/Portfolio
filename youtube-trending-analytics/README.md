@@ -75,7 +75,7 @@ The `visuals/` folder contains exploratory charts, including category engagement
 | `data/processed/video_level_dunn_clean.csv` | Cleaned Dunn test output |
 | `data/processed/video_level_dunn_results.csv` | Dunn test results |
 
-The accompanying `data_quality_report.txt` records the validation results for the prepared dataset. The step-by-step project guide is retained as `GUIA_PASO_A_PASO.md`.
+The accompanying `data_quality_report.txt` records the validation results for the prepared dataset. Project instructions are not included in this public repository.
 
 ## Methodology notes
 
