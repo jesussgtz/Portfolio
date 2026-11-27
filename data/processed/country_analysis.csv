@@ -1,0 +1,6 @@
+country,observations,unique_videos,avg_engagement_pct,median_engagement_pct,avg_days_to_trend,median_days_to_trend,p90_days_to_trend,videos_over_7_days,delayed_trending_pct,engagement_rank
+GB,3143,3143,5.24,4.085,3.628,2.0,8.8,365,11.61,1
+FR,29477,29477,5.102,3.243,1.215,1.0,1.0,223,0.76,2
+DE,28331,28331,4.694,3.263,1.192,1.0,2.0,142,0.5,3
+US,6158,6158,4.67,3.724,2.272,2.0,4.0,117,1.9,4
+CA,23828,23828,4.084,2.979,1.166,1.0,2.0,140,0.59,5

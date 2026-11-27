@@ -1,0 +1,79 @@
+category,country,observations,unique_videos,avg_engagement_pct,median_engagement_pct,avg_days_to_trend,sample_status
+Autos & Vehicles,CA,246,246,4.261,4.171,1.232,Sufficient sample
+Autos & Vehicles,DE,661,661,5.064,4.37,1.113,Sufficient sample
+Autos & Vehicles,FR,560,560,5.358,4.948,1.148,Sufficient sample
+Autos & Vehicles,GB,12,12,2.85,3.39,3.75,Low sample
+Autos & Vehicles,US,65,65,2.294,1.942,4.015,Sufficient sample
+Comedy,CA,1937,1937,6.297,5.614,1.158,Sufficient sample
+Comedy,DE,1698,1698,5.324,4.103,1.206,Sufficient sample
+Comedy,FR,2568,2568,7.014,6.563,1.173,Sufficient sample
+Comedy,GB,196,196,4.71,3.335,2.648,Sufficient sample
+Comedy,US,543,543,5.581,4.664,1.851,Sufficient sample
+Education,CA,585,585,5.582,5.346,1.171,Sufficient sample
+Education,DE,658,658,7.483,5.854,1.184,Sufficient sample
+Education,FR,487,487,8.679,8.122,1.041,Sufficient sample
+Education,GB,33,33,5.941,5.233,4.212,Sufficient sample
+Education,US,240,240,4.9,4.729,2.342,Sufficient sample
+Entertainment,CA,8035,8035,3.226,2.092,1.134,Sufficient sample
+Entertainment,DE,10506,10506,4.289,2.661,1.16,Sufficient sample
+Entertainment,FR,7307,7307,4.13,1.988,1.147,Sufficient sample
+Entertainment,GB,822,822,4.27,3.216,3.434,Sufficient sample
+Entertainment,US,1569,1569,3.738,2.913,2.13,Sufficient sample
+Film & Animation,CA,1133,1133,3.47,2.514,1.24,Sufficient sample
+Film & Animation,DE,1520,1520,3.423,1.913,1.266,Sufficient sample
+Film & Animation,FR,1602,1602,4.166,2.36,1.253,Sufficient sample
+Film & Animation,GB,190,190,4.227,2.931,4.158,Sufficient sample
+Film & Animation,US,301,301,4.067,3.401,2.631,Sufficient sample
+Gaming,CA,768,768,6.164,5.993,1.076,Sufficient sample
+Gaming,DE,1077,1077,6.817,6.114,1.11,Sufficient sample
+Gaming,FR,1079,1079,8.191,7.517,1.051,Sufficient sample
+Gaming,GB,167,167,4.557,3.924,3.569,Sufficient sample
+Gaming,US,99,99,5.416,5.109,1.818,Sufficient sample
+Howto & Style,CA,1266,1266,6.306,6.062,1.14,Sufficient sample
+Howto & Style,DE,1353,1353,6.501,5.859,1.096,Sufficient sample
+Howto & Style,FR,1866,1866,8.016,7.942,1.139,Sufficient sample
+Howto & Style,GB,187,187,5.574,5.064,3.086,Sufficient sample
+Howto & Style,US,590,590,5.887,5.457,2.298,Sufficient sample
+Movies,CA,1,1,4.334,4.334,0.0,Low sample
+Movies,DE,1,1,2.957,2.957,1.0,Low sample
+Movies,FR,10,10,1.481,1.559,1.7,Low sample
+Music,CA,1550,1550,6.388,5.522,1.543,Sufficient sample
+Music,DE,1354,1354,7.384,6.638,1.453,Sufficient sample
+Music,FR,2357,2357,7.577,7.051,1.534,Sufficient sample
+Music,GB,851,851,7.48,6.433,3.872,Sufficient sample
+Music,US,787,787,7.962,7.071,2.175,Sufficient sample
+News & Politics,CA,2737,2737,3.461,2.028,1.102,Sufficient sample
+News & Politics,DE,2188,2188,3.614,2.167,1.16,Sufficient sample
+News & Politics,FR,2882,2882,3.328,1.429,1.18,Sufficient sample
+News & Politics,GB,123,123,3.456,2.747,3.35,Sufficient sample
+News & Politics,US,470,470,2.332,1.824,1.904,Sufficient sample
+Nonprofits & Activism,US,13,13,4.812,3.6,3.615,Low sample
+People & Blogs,CA,2515,2515,3.719,2.369,1.264,Sufficient sample
+People & Blogs,DE,4295,4295,4.403,2.14,1.308,Sufficient sample
+People & Blogs,FR,4520,4520,3.824,1.75,1.412,Sufficient sample
+People & Blogs,GB,269,269,5.689,4.905,4.375,Sufficient sample
+People & Blogs,US,481,481,5.421,4.383,2.534,Sufficient sample
+Pets & Animals,CA,211,211,6.187,5.359,1.303,Sufficient sample
+Pets & Animals,DE,200,200,8.138,8.457,1.13,Sufficient sample
+Pets & Animals,FR,194,194,9.478,9.782,1.17,Sufficient sample
+Pets & Animals,GB,40,40,4.779,4.781,6.375,Sufficient sample
+Pets & Animals,US,136,136,5.107,5.014,2.963,Sufficient sample
+Science & Technology,CA,623,623,5.439,4.868,1.091,Sufficient sample
+Science & Technology,DE,634,634,6.436,6.061,1.118,Sufficient sample
+Science & Technology,FR,518,518,8.814,8.325,1.236,Sufficient sample
+Science & Technology,GB,40,40,4.239,3.665,2.325,Sufficient sample
+Science & Technology,US,361,361,4.232,3.781,3.0,Sufficient sample
+Shows,CA,104,104,0.943,0.672,1.096,Sufficient sample
+Shows,DE,92,92,0.85,0.665,1.043,Sufficient sample
+Shows,FR,95,95,0.787,0.661,1.0,Sufficient sample
+Shows,US,4,4,3.476,3.38,1.75,Low sample
+Sports,CA,1916,1916,2.017,1.295,0.956,Sufficient sample
+Sports,DE,1980,1980,2.994,2.043,1.085,Sufficient sample
+Sports,FR,3339,3339,3.783,1.995,1.049,Sufficient sample
+Sports,GB,205,205,2.301,1.744,3.21,Sufficient sample
+Sports,US,439,439,1.951,1.476,1.991,Sufficient sample
+Travel & Events,CA,201,201,4.259,4.246,1.343,Sufficient sample
+Travel & Events,DE,114,114,6.551,5.812,1.053,Sufficient sample
+Travel & Events,FR,93,93,6.986,5.885,1.28,Sufficient sample
+Travel & Events,GB,8,8,5.651,3.876,2.875,Low sample
+Travel & Events,US,60,60,2.989,2.628,4.183,Sufficient sample

@@ -1,0 +1,72 @@
+category,country,video_count,avg_engagement_rate_pct,avg_days_to_trend
+Autos & Vehicles,CA,246,4.26,1.2
+Autos & Vehicles,DE,661,5.06,1.1
+Autos & Vehicles,FR,560,5.36,1.1
+Autos & Vehicles,US,65,2.29,4.0
+Comedy,CA,1937,6.3,1.2
+Comedy,DE,1698,5.32,1.2
+Comedy,FR,2568,7.01,1.2
+Comedy,GB,196,4.71,2.6
+Comedy,US,543,5.58,1.9
+Education,CA,585,5.58,1.2
+Education,DE,658,7.48,1.2
+Education,FR,487,8.68,1.0
+Education,GB,33,5.94,4.2
+Education,US,240,4.9,2.3
+Entertainment,CA,8035,3.23,1.1
+Entertainment,DE,10506,4.29,1.2
+Entertainment,FR,7307,4.13,1.1
+Entertainment,GB,822,4.27,3.4
+Entertainment,US,1569,3.74,2.1
+Film & Animation,CA,1133,3.47,1.2
+Film & Animation,DE,1520,3.42,1.3
+Film & Animation,FR,1602,4.17,1.3
+Film & Animation,GB,190,4.23,4.2
+Film & Animation,US,301,4.07,2.6
+Gaming,CA,768,6.16,1.1
+Gaming,DE,1077,6.82,1.1
+Gaming,FR,1079,8.19,1.1
+Gaming,GB,167,4.56,3.6
+Gaming,US,99,5.42,1.8
+Howto & Style,CA,1266,6.31,1.1
+Howto & Style,DE,1353,6.5,1.1
+Howto & Style,FR,1866,8.02,1.1
+Howto & Style,GB,187,5.57,3.1
+Howto & Style,US,590,5.89,2.3
+Music,CA,1550,6.39,1.5
+Music,DE,1354,7.38,1.5
+Music,FR,2357,7.58,1.5
+Music,GB,851,7.48,3.9
+Music,US,787,7.96,2.2
+News & Politics,CA,2737,3.46,1.1
+News & Politics,DE,2188,3.61,1.2
+News & Politics,FR,2882,3.33,1.2
+News & Politics,GB,123,3.46,3.3
+News & Politics,US,470,2.33,1.9
+People & Blogs,CA,2515,3.72,1.3
+People & Blogs,DE,4295,4.4,1.3
+People & Blogs,FR,4520,3.82,1.4
+People & Blogs,GB,269,5.69,4.4
+People & Blogs,US,481,5.42,2.5
+Pets & Animals,CA,211,6.19,1.3
+Pets & Animals,DE,200,8.14,1.1
+Pets & Animals,FR,194,9.48,1.2
+Pets & Animals,GB,40,4.78,6.4
+Pets & Animals,US,136,5.11,3.0
+Science & Technology,CA,623,5.44,1.1
+Science & Technology,DE,634,6.44,1.1
+Science & Technology,FR,518,8.81,1.2
+Science & Technology,GB,40,4.24,2.3
+Science & Technology,US,361,4.23,3.0
+Shows,CA,104,0.94,1.1
+Shows,DE,92,0.85,1.0
+Shows,FR,95,0.79,1.0
+Sports,CA,1916,2.02,1.0
+Sports,DE,1980,2.99,1.1
+Sports,FR,3339,3.78,1.0
+Sports,GB,205,2.3,3.2
+Sports,US,439,1.95,2.0
+Travel & Events,CA,201,4.26,1.3
+Travel & Events,DE,114,6.55,1.1
+Travel & Events,FR,93,6.99,1.3
+Travel & Events,US,60,2.99,4.2
