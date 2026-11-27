@@ -25,7 +25,24 @@ The grain is one row per video-country observation. A video may appear in multip
 
 ## Key findings
 
-- **Music:** 7.30% average engagement.\n- **Pets & Animals:** 7.24% average engagement.\n- **Gaming:** 6.96% average engagement.\n\n- **Shows:** 0.90% average engagement (lower end of the included categories).\n- **Sports:** 3.01% average engagement (lower end of the included categories).\n- **News & Politics:** 3.39% average engagement (lower end of the included categories).\n\n### Country comparison\n\n| Country | Observations | Distinct video IDs | Avg. engagement | Avg. days to trend |\n|---|---:|---:|---:|---:|\n| CA | 23,828 | 23,828 | 4.08% | 1.17 |\n| DE | 28,331 | 28,331 | 4.69% | 1.19 |\n| FR | 29,477 | 29,477 | 5.10% | 1.21 |\n| GB | 3,143 | 3,143 | 5.24% | 3.63 |\n| US | 6,158 | 6,158 | 4.67% | 2.27 |\n
+- **Music:** 7.30% average engagement.
+- **Pets & Animals:** 7.24% average engagement.
+- **Gaming:** 6.96% average engagement.
+
+- **Shows:** 0.90% average engagement (lower end of the included categories).
+- **Sports:** 3.01% average engagement (lower end of the included categories).
+- **News & Politics:** 3.39% average engagement (lower end of the included categories).
+
+### Country comparison
+
+| Country | Observations | Distinct video IDs | Avg. engagement | Avg. days to trend |
+|---|---:|---:|---:|---:|
+| CA | 23,828 | 23,828 | 4.08% | 1.17 |
+| DE | 28,331 | 28,331 | 4.69% | 1.19 |
+| FR | 29,477 | 29,477 | 5.10% | 1.21 |
+| GB | 3,143 | 3,143 | 5.24% | 3.63 |
+| US | 6,158 | 6,158 | 4.67% | 2.27 |
+
 
 ### Correlation and interpretation
 
@@ -120,7 +137,7 @@ youtube-trending-analytics/
 
 ## Reproducibility note
 
-The uploaded project archive did not contain the original raw source CSV/JSON files. The processed datasets, notebook, scripts, SQL, visuals, Power BI report, guide, and HTML dashboard are included. To reproduce the full preparation from raw inputs, the original source files and their attribution/licensing details must also be obtained.
+The uploaded project archive did not contain the original raw source CSV/JSON files. The processed datasets, notebook, scripts, SQL queries, visuals, Power BI report, and HTML dashboard are included. The original raw source files are not included. To reproduce the full preparation from raw inputs, the original source files and their attribution/licensing details must also be obtained.
 
 ## Tools
 
