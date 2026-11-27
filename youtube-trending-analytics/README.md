@@ -5,6 +5,14 @@ This project analyzes historical YouTube Trending data from the United States, G
 
 > **Scope:** These are historical observations from 2017–2018. The analysis does not establish how YouTube's current recommendation or trending systems work.
 
+## Data source and attribution
+
+The historical trending-video data used in this project comes from **[Trending YouTube Video Statistics](https://www.kaggle.com/datasets/datasnaek/youtube-new)**, published on Kaggle by **datasnaek**. The dataset was collected using the YouTube API and contains daily trending-video records for multiple regions, including the five markets analyzed here: US, GB, CA, DE, and FR.
+
+**Dataset license:** CC0: Public Domain, as identified in the Kaggle dataset metadata.
+
+This project uses prepared and transformed data for educational and analytical purposes. The original raw CSV and JSON files are not redistributed in this repository. Please consult the Kaggle dataset page for its source description, metadata, and license information.
+
 ## Business questions
 
 1. Which content categories show higher average engagement?
