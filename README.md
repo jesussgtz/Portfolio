@@ -1,85 +1,70 @@
 # Data Analytics Portfolio – Jesus Gutierrez
 
-Data Analyst with hands-on experience in Python, SQL, and Power BI. This portfolio contains end-to-end analytics projects covering data cleaning, EDA, funnel analysis, cohort retention, A/B testing, and business intelligence dashboards.
+Data Analyst focused on using Python, SQL, and Power BI to turn data into clear, practical insights. This portfolio highlights independent projects first, followed by selected projects completed during my TripleTen Data Analytics training.
 
 ---
 
-## Projects
+## Independent Projects
+
+### YouTube Trending Analytics — Content Engagement & Trending Performance | Python · SQL · Power BI
+
+Analyzed YouTube trending-video data across five markets (US, GB, CA, DE, FR) to explore category engagement and how quickly videos reached the trending list.
+
+**Tools:** Python, pandas, SQL, Power BI, Jupyter Notebook, HTML
+
+**Project work:**
+- Prepared and analyzed 90,937 video-country observations representing 76,387 distinct video IDs.
+- Compared engagement rates across 17 content categories and five countries.
+- Examined time-to-trending patterns and category-country differences.
+- Built an interactive HTML dashboard and a three-page Power BI report.
+- Documented data-quality checks, analytical scripts, and SQL queries.
+
+[View YouTube Trending Analytics](https://github.com/jesussgtz/Portfolio/tree/main/youtube-trending-analytics)
+
+### Olist E-commerce — Delivery Delays & Customer Satisfaction | Python
+
+Analyzed the relationship between delivery delays and customer review scores using five relational tables from the Brazilian E-Commerce dataset.
+
+**Tools:** Python, pandas, Jupyter Notebook, Power BI
+
+**Project work:**
+- Cleaned and joined five tables to create an analysis dataset of 95,824 delivered orders with valid reviews.
+- Compared review scores for on-time/early and late deliveries.
+- Identified a notable decline in review scores when delivery delays reached four or more days.
+- Explored differences across 34 product categories.
+
+[View Olist project](https://github.com/jesussgtz/Portfolio/tree/main/olist-delivery-satisfaction)
+
+---
+
+## Additional Projects — TripleTen Data Analytics Training
+
+The following projects were completed as part of my TripleTen Data Analytics training.
 
 ### RappiPlus Business Analytics | Python · SQL · Power BI
 
-End-to-end analytics project for a subscription e-commerce platform.
+Analyzed e-commerce order data, calculated financial KPIs, examined user event activity and cohorts, evaluated a checkout experiment, and built an executive Power BI dashboard.
 
-**Tools used:**
-- Python (pandas, NumPy, statsmodels)
-- SQL (PostgreSQL, CTEs, Window Functions)
-- Power BI / DAX
-- Jupyter Notebook
-
-**Key tasks:**
-- Cleaned and validated 25,000+ order records (nulls, duplicates, encoding issues)
-- Calculated core KPIs: Revenue ($51.97M), Profit ($5.97M, 11.5% margin), Ticket Promedio ($2,083)
-- Analyzed six conversion events in PostgreSQL; 80.04% of first-visit users also appear in the purchase event (event counts are not a sequential user-level funnel)
-- Analyzed weekly cohort retention across 6 months using SQL window functions; notebook interpretation reports 40–44% retention across cohorts and weeks 1–3
-- Ran a two-proportion Z-test on 10,000 users: 15.69% control vs. 16.29% treatment (+0.60 pp; Z=-0.8133, p=0.4161), not statistically significant
-- Delivered a two-page Power BI executive dashboard with DAX measures, KPI cards, and cohort heatmap
-
----
-
-### Urban Mobility & Economic Productivity | Python
-
-Analysis of the relationship between traffic congestion and economic productivity across major Latin American cities.
-
-**Tools used:**
-- Python (pandas, NumPy, matplotlib, seaborn)
-- Jupyter Notebook
-
-**Key tasks:**
-- Cleaned and merged multi-source datasets (TomTom Traffic Index + OECD Cities)
-- Performed EDA on congestion and GDP per capita data
-- Identified correlation (r=0.28) between traffic delay and economic output
-- Built dual-axis visualization across 14 cities
-
----
-
-### Walmart Sales Analysis | Excel
-
-Business-oriented analysis of Walmart sales data to identify KPIs and performance trends.
-
-**Tools used:**
-- Microsoft Excel (Power Query, PivotTables, Charts)
-
-**Key tasks:**
-- Sales trend analysis by category and time period
-- Identification of top-performing departments
-- Refreshable dashboard with executive-level KPI summary
-
----
+[View RappiPlus project](https://github.com/jesussgtz/Portfolio/tree/main/rappiplus-analytics)
 
 ### ConnectaTel Customer Analysis | Python
 
-Customer behavior analysis for a telecom company, including segmentation and business insights.
+Cleaned and analyzed telecom usage data, engineered customer-level metrics, explored outliers, and segmented customers by usage and age.
 
-[View Project](https://github.com/jesussgtz/Portfolio/blob/main/connectatel-analysis)
+[View ConnectaTel project](https://github.com/jesussgtz/Portfolio/tree/main/connectatel-analysis)
 
-**Tools used:**
-- Python (pandas, NumPy, matplotlib, seaborn)
+### Urban Mobility & Economic Productivity | Python
 
-**Key tasks:**
-- Data cleaning: handling nulls, invalid values, and feature engineering
-- Usage analysis (calls, messages, minutes)
-- Customer segmentation by usage level and age group
-- Outlier detection and visualization
+Explored the relationship between traffic congestion and GDP per capita across 14 cities using mobility and economic datasets.
 
-**Key insights:**
-- Most users fall into the medium usage segment
-- High-usage users represent high-value customers
-- Opportunity to optimize telecom plans and increase revenue
+### Walmart Sales Analysis | Excel
+
+Analyzed sales trends and category performance and built a refreshable dashboard using Power Query, PivotTables, and charts.
 
 ---
 
 ## About Me
 
-Junior Data Analyst focused on turning raw data into clear business insights. TripleTen Data Analysis certified (2026). Bilingual (Spanish/English). Seeking remote roles in data analytics or business intelligence.
+TripleTen-certified Data Analyst with a background in customer-facing work and technical troubleshooting. Bilingual in Spanish and English, and interested in junior and entry-level opportunities in data analytics, reporting, and business intelligence.
 
-**Skills:** Python · SQL · Power BI · Excel · EDA · A/B Testing · Cohort Analysis · Funnel Analysis · KPI Reporting
+**Skills:** Python · SQL · Power BI · Excel · Data Cleaning · Exploratory Data Analysis · KPI Reporting · Statistical Testing · Data Visualization
